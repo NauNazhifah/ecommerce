@@ -1,0 +1,645 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda &amp; Katalog Produk — LunaAudio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0e4733cf266115ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#BB0112',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E02928',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#FFB4AB',
+        'dark-on-secondary': '#690005',
+        'dark-secondary-container': '#BB0112',
+        'dark-on-secondary-container': '#FFC8C1',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Shell (Solid surface, no backdrop-blur) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <a href="#beranda" class="inline-flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary rounded-sm">
+          <span class="w-8 h-8 rounded-DEFAULT bg-light-tertiary text-light-on-tertiary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">graphic_eq</span>
+          </span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tracking-tight">LunaAudio</span>
+        </a>
+
+        <!-- Searchbar (FR-004) -->
+        <div class="w-full md:w-96 order-3 md:order-2">
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="catalog-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center w-full bg-light-surface-container-low border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-xs focus-within:bg-light-surface-container-lowest focus-within:border-light-primary focus-within:ring-2 focus-within:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <input id="search-input-01" type="search" aria-label="Cari produk audio" placeholder="Cari headphone, DAC, atau speaker..." class="w-full border-0 bg-transparent text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0 p-gutter-xs">
+            <button type="submit" aria-label="Cari produk" class="inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-primary p-gutter-xs rounded-sm transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Global Actions -->
+        <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-md order-2 md:order-3">
+          <a href="#katalog" class="hidden sm:inline-flex items-center text-label-lg font-label text-light-tertiary border-b-2 border-light-tertiary pb-gutter-xs">
+            <span data-design-text-token="label-lg">Katalog</span>
+          </a>
+          <a href="#status-pesanan" class="hidden sm:inline-flex items-center text-label-lg font-label text-light-on-surface-variant hover:text-light-on-surface pb-gutter-xs transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Cek Pesanan</span>
+          </a>
+          <a href="#admin-login" class="hidden lg:inline-flex items-center text-label-md font-label text-light-on-surface-variant hover:text-light-on-surface px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Portal Admin</span>
+          </a>
+
+          <!-- Cart Trigger -->
+          <a href="#keranjang" aria-label="Buka keranjang belanja, 2 item" id="cart-nav-btn" class="inline-flex items-center gap-gutter-sm bg-light-surface-container-low hover:bg-light-surface-container border border-light-outline-variant px-gutter-md py-gutter-sm rounded-DEFAULT transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary">
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hidden sm:inline">Keranjang</span>
+            <!-- COMPONENT: badge-numeric -->
+            <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs rounded-full bg-light-tertiary text-light-on-tertiary">
+              <span id="cart-count-value" data-design-text-token="label-md" class="font-mono text-mono-sm tabular-nums">2</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Workspace: Catalog-First Sticky Sidebar -->
+    <main id="katalog" class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-gutter-xl items-start">
+
+        <!-- Left Sticky Filter Rail -->
+        <aside aria-label="Filter katalog produk" class="lg:sticky lg:top-24 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-light-outline-variant">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Katalog Audio
+            </h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Perangkat dengar presisi untuk studio dan meja kerja. Seluruh item berstatus aktif siap kirim.
+            </p>
+          </div>
+
+          <!-- Category Filter -->
+          <section aria-labelledby="filter-kategori-heading" class="flex flex-col gap-gutter-sm">
+            <h2 id="filter-kategori-heading" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Kategori Produk</h2>
+            <div class="flex flex-wrap lg:flex-col gap-gutter-xs" role="radiogroup" aria-label="Pilih kategori">
+              <button type="button" data-category="all" class="category-filter-btn w-auto lg:w-full text-left flex items-center justify-between px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-tertiary text-light-on-tertiary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Semua Produk</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">6</span>
+              </button>
+              <button type="button" data-category="Headphone" class="category-filter-btn w-auto lg:w-full text-left flex items-center justify-between px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Headphone &amp; IEM</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">2</span>
+              </button>
+              <button type="button" data-category="DAC" class="category-filter-btn w-auto lg:w-full text-left flex items-center justify-between px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">DAC &amp; Amplifier</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">2</span>
+              </button>
+              <button type="button" data-category="Speaker" class="category-filter-btn w-auto lg:w-full text-left flex items-center justify-between px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Speaker &amp; Kabel</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">2</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Stock Availability Filter -->
+          <section aria-labelledby="filter-stok-heading" class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+            <h2 id="filter-stok-heading" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Ketersediaan</h2>
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer select-none">
+              <input id="in-stock-only-toggle" type="checkbox" class="w-4 h-4 rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Hanya tampilkan stok tersedia</span>
+            </label>
+          </section>
+
+          <!-- Midtrans Payment Verification Note -->
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified_user</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Pembayaran Midtrans</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Mendukung QRIS, Virtual Account BCA/Mandiri/BNI, GoPay, dan Kartu Kredit dengan verifikasi status otomatis.
+            </p>
+          </div>
+        </aside>
+
+        <!-- Right Catalog Grid Area -->
+        <section aria-label="Daftar produk aktif" class="flex flex-col gap-gutter-lg">
+          <!-- Catalog Toolbar -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+            <p id="catalog-count-label" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Menampilkan <span class="font-mono text-mono-md text-light-on-surface tabular-nums">6</span> produk aktif
+            </p>
+            <div class="flex items-center gap-gutter-sm">
+              <label for="sort-select" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Urutkan:</label>
+              <select id="sort-select" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-xs text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary">
+                <option value="featured">Pilihan Utama</option>
+                <option value="price-asc">Harga Terendah</option>
+                <option value="price-desc">Harga Tertinggi</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Empty Search State (hidden by default) -->
+          <div id="empty-catalog-state" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-display-lg text-light-on-surface-variant" aria-hidden="true">search_off</span>
+            <div class="flex flex-col gap-gutter-xs max-w-md">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Produk tidak ditemukan</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tidak ada produk aktif yang cocok dengan kata kunci atau filter Anda. Coba reset pencarian.</p>
+            </div>
+            <button id="reset-filters-btn" type="button" class="inline-flex items-center justify-center bg-light-tertiary text-light-on-tertiary hover:bg-light-tertiary-container px-gutter-lg py-gutter-sm rounded-DEFAULT transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Tampilkan Semua Produk</span>
+            </button>
+          </div>
+
+          <!-- 3-Column Product Grid (FR-002, FR-003, FR-005, FR-006) -->
+          <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Product 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Headphone" data-price="1850000" data-stock="14" data-name="SinarMonitor M1 Studio" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <a href="#product-m1" class="block w-full aspect-square rounded-md bg-light-surface-container-low overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIxEEmMd_wWzpKOZir81zvIIMZebEtZJ9EiMVFZJmU6xX9WWsr4iZYYvPe0-QPHvIbyqvrxzNx1N3cn6EpgXJAvHOJKgB1NJOAQ34yG-hiyzeuavCW2HdXaanPfvTNAPUlxJsaRwu43w249RPb-aAH5LDT7EF6bbQfoImIW9ToK_80TnLb_44geAWbeeahzfTvsjCEVnVekeoNbQ7ALn-nA9nXOGakm2eVKCmg9fmU731SO-VJ9Y9-sSI1" alt="Headphone studio open-back SinarMonitor M1 Studio" class="w-full h-full object-cover" data-stitch-original-src="c60589f76381b4a6===../../images/prod_headphone_m1.jpg">
+                </a>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Headphone</span>
+                  <!-- COMPONENT: badge-success -->
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Stok Tersedia (14)</span>
+                  </span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    <a href="#product-m1" class="hover:text-light-primary transition-colors duration-state-change ease-state-change">SinarMonitor M1 Studio</a>
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Headphone open-back driver planar 50mm dengan bantalan velour dan respons frekuensi datar.
+                  </p>
+                </header>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-title-md text-light-on-surface tabular-nums font-medium">Rp 1.850.000</span>
+                  <a href="#product-m1" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Lihat Detail</a>
+                </div>
+                <button type="button" data-product-name="SinarMonitor M1 Studio" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-gutter-sm bg-light-tertiary text-light-on-tertiary hover:bg-light-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary px-gutter-md py-gutter-sm rounded-DEFAULT transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah ke Keranjang</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="DAC" data-price="945000" data-stock="2" data-name="DAC-01 Portable Amp" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <a href="#product-dac01" class="block w-full aspect-square rounded-md bg-light-surface-container-low overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_ZTtMYGxrFyLWFofPg6Rqh-0MKgX8VzAXduUGWBxN0qhD-iHx_vWsKtufS6OF3SO--cV-RTxm65z_lMzq5P7U2oFem-faImD7BjNJb1AQD3yPpWnHugYkvE4xnLw8vmSNkQYhsL0VFshqHW_FwvVXso-KeQpqYikuVC6GZri3xORY5SbkinBVF-jPdBh3dD1kKpcb0AvA2WZsWpsSF_1rGdfKKAa0sgeU_0lSwyPt_umq7c5z" alt="DAC portable aluminium dengan kenop volume biru kobalt DAC-01" class="w-full h-full object-cover" data-stitch-original-src="c2369e5dcedd6d98===../../images/prod_dac_amp.jpg">
+                </a>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">DAC &amp; Amp</span>
+                  <!-- COMPONENT: badge-warning -->
+                  <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Sisa 2 Unit</span>
+                  </span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    <a href="#product-dac01" class="hover:text-light-primary transition-colors duration-state-change ease-state-change">DAC-01 Portable Amp</a>
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Konverter USB-C 32-bit/384kHz dengan sasis aluminium CNC dan output seimbang 4.4mm.
+                  </p>
+                </header>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-title-md text-light-on-surface tabular-nums font-medium">Rp 945.000</span>
+                  <a href="#product-dac01" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Lihat Detail</a>
+                </div>
+                <button type="button" data-product-name="DAC-01 Portable Amp" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-gutter-sm bg-light-tertiary text-light-on-tertiary hover:bg-light-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary px-gutter-md py-gutter-sm rounded-DEFAULT transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah ke Keranjang</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Speaker" data-price="2450000" data-stock="7" data-name="SinarDesk S2 Bookshelf" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <a href="#product-s2" class="block w-full aspect-square rounded-md bg-light-surface-container-low overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdHb5VQHgSvLAOo_PJlPww1c1v4wtYIt-QYHXm6qZK3CQ_rZMsfgSDCq8ST2BsXa7W0Ej0wpmoP-SwTLxN4mtTC8iW10XVMQ6VYUTVr_fcxLblyotb05w9Mp0tvrfdPcllYd4wWWgpO3g7x1ChdW-7CJu7Dh__m5NzRXomfhLv6GkCo1PtVO3rWmV39MKXCLdS-p_ACW9E0Vwjycdjg8N8Wm6M_id3_cTJdGrlII8xPrtqCjhuOCoOJQ" alt="Sepasang speaker meja kayu walnut aktif SinarDesk S2 Bookshelf" class="w-full h-full object-cover" data-stitch-original-src="b266cadf8f046999===../../images/prod_speaker_s2.jpg">
+                </a>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Speaker Meja</span>
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Stok Tersedia (7)</span>
+                  </span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    <a href="#product-s2" class="hover:text-light-primary transition-colors duration-state-change ease-state-change">SinarDesk S2 Bookshelf</a>
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Speaker monitor aktif kabinet kayu walnut 60W RMS dengan input USB-C dan RCA.
+                  </p>
+                </header>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-title-md text-light-on-surface tabular-nums font-medium">Rp 2.450.000</span>
+                  <a href="#product-s2" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Lihat Detail</a>
+                </div>
+                <button type="button" data-product-name="SinarDesk S2 Bookshelf" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-gutter-sm bg-light-tertiary text-light-on-tertiary hover:bg-light-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary px-gutter-md py-gutter-sm rounded-DEFAULT transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah ke Keranjang</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Headphone" data-price="620000" data-stock="21" data-name="KalaIn-Ear E3 Monitor" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <a href="#product-e3" class="block w-full aspect-square rounded-md bg-light-surface-container-low overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDW10CzK0KbG4ZwBDQ-1Ga9jku14M-5i71VkAPSmscIKVZ8kW3G37b0s7tpAWz1bQw3a9lNdi5OhnDAp-wIOAmYRKu_uh9_u6qr8az-Ewqqs3OZiCi_4UieUlqEaAHXmmrBxbmweDQQ0W_zHowqufnKqMZKme0NJIPTeImdlLq4Oyt29afrH7E2rY3hjScEMg133tbF4GQk5cAF4vFdsHr0fObDTtRxF-Qa3u0Uv3HqeFdJ6IQ" alt="In-ear monitor resin transparan dengan kabel braided KalaIn-Ear E3" class="w-full h-full object-cover" data-stitch-original-src="aace46c1e24e28a4===../../images/prod_iem_e3.jpg">
+                </a>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">In-Ear Monitor</span>
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Stok Tersedia (21)</span>
+                  </span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    <a href="#product-e3" class="hover:text-light-primary transition-colors duration-state-change ease-state-change">KalaIn-Ear E3 Monitor</a>
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    IEM dual-driver hibrid cangkang resin ergonomis dengan konektor 2-pin lepas-pasang.
+                  </p>
+                </header>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-title-md text-light-on-surface tabular-nums font-medium">Rp 620.000</span>
+                  <a href="#product-e3" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Lihat Detail</a>
+                </div>
+                <button type="button" data-product-name="KalaIn-Ear E3 Monitor" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-gutter-sm bg-light-tertiary text-light-on-tertiary hover:bg-light-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary px-gutter-md py-gutter-sm rounded-DEFAULT transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah ke Keranjang</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 5 (Out of stock example per FR-003 / FR-012) -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="DAC" data-price="3290000" data-stock="0" data-name="AuraClass-A Desktop Amp" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <a href="#product-aura" class="block w-full aspect-square rounded-md bg-light-surface-container-low overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwsXqJWNqtEIQIJ9-W0J5j-HmHkjxg-jh8gmeoMcbaDJzJRsc0wVY232F6_F2ZPGc4KimymaIFb5TV2Lqs3NG2rMaDxoWSDI6Imsi_SkmjL2PhfbukV5iNsFBPJCWTYezOYf9Aj7UmK8LZEdpqypOBGucABNN74EaRvFK2OVZEQAAqSH-AE-S4jIq0kBb_Oy6gXvPLUibrlmTZYnIhgik914_M4udu11ZJfG4GJTV3q5YDDnWo5mbTFg" alt="Amplifier headphone desktop Class-A AuraClass-A" class="w-full h-full object-cover opacity-80" data-stitch-original-src="017babac16b4337f===../../images/prod_desktop_amp.jpg">
+                </a>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Desktop Amp</span>
+                  <!-- COMPONENT: badge-error -->
+                  <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Stok Habis</span>
+                  </span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    <a href="#product-aura" class="hover:text-light-primary transition-colors duration-state-change ease-state-change">AuraClass-A Desktop Amp</a>
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Amplifier diskrit Class-A berdaya tinggi untuk headphone impedansi 300 Ohm.
+                  </p>
+                </header>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-title-md text-light-on-surface tabular-nums font-medium">Rp 3.290.000</span>
+                  <a href="#product-aura" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Lihat Detail</a>
+                </div>
+                <!-- COMPONENT: button-primary-disabled -->
+                <button data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" type="button" disabled class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-surface-container-high text-light-on-surface-variant cursor-not-allowed px-gutter-md py-gutter-sm rounded-DEFAULT opacity-75">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Stok Habis</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 6 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Speaker" data-price="385000" data-stock="18" data-name="OFC-44 Kabel Braided" class="product-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col justify-between gap-gutter-md hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <a href="#product-ofc44" class="block w-full aspect-square rounded-md bg-light-surface-container-low overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYPs18w7GjndDoeHcqQG9ESfw5Pp0MbO7gvAxNIDUPNjbNIcwOAO7SPrOjCEhQRRxhq9KOQpRazEXA8gxPBgUuulO0NU8U1VjSAcUzR55xxzabOBzlDqFAAQMN4huIzIQRjUyt0m-ctBKdSs_7_BFpVTLXslFp46TJKynAVpOVSgC3KH4fFjwM65Ds1Z7LB36JHQjr-l8RskPEYLDHlqkfcfRrP1vWKaFRWcYv_tsASxwhynbRli0" alt="Kabel audio braided tembaga bebas oksigen OFC-44" class="w-full h-full object-cover" data-stitch-original-src="7bff9dfe6629cd61===../../images/prod_cable_ofc.jpg">
+                </a>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Kabel Audio</span>
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Stok Tersedia (18)</span>
+                  </span>
+                </div>
+                <header class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                    <a href="#product-ofc44" class="hover:text-light-primary transition-colors duration-state-change ease-state-change">OFC-44 Kabel Braided</a>
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Kabel tembaga bebas oksigen 8-core dengan konektor 4.4mm berlapis emas 24K.
+                  </p>
+                </header>
+              </div>
+              <footer class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-md" class="font-mono text-title-md text-light-on-surface tabular-nums font-medium">Rp 385.000</span>
+                  <a href="#product-ofc44" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Lihat Detail</a>
+                </div>
+                <button type="button" data-product-name="OFC-44 Kabel Braided" class="add-to-cart-btn w-full inline-flex items-center justify-center gap-gutter-sm bg-light-tertiary text-light-on-tertiary hover:bg-light-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary px-gutter-md py-gutter-sm rounded-DEFAULT transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah ke Keranjang</span>
+                </button>
+              </footer>
+            </article>
+
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Toast Notification for Add to Cart -->
+    <div id="cart-toast" role="status" aria-live="polite" hidden class="fixed bottom-gutter-lg right-gutter-lg z-40 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-md rounded-DEFAULT shadow-md flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+      <span id="cart-toast-text" data-design-text-token="body-md" class="font-body text-body-md">Produk ditambahkan ke keranjang.</span>
+    </div>
+
+    <!-- Footer Shell -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest mt-section">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+          © 2026 SinarAudio Indonesia. Pembayaran diproses aman melalui Midtrans Snap.
+        </p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#tentang" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Garansi &amp; Pengiriman</a>
+          <a href="#status-pesanan" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Cek Status Pembayaran</a>
+          <a href="#admin-login" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Admin</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('search-input-01');
+      var searchForm = document.getElementById('catalog-search-form');
+      var categoryButtons = document.querySelectorAll('.category-filter-btn');
+      var inStockToggle = document.getElementById('in-stock-only-toggle');
+      var sortSelect = document.getElementById('sort-select');
+      var productGrid = document.getElementById('product-grid');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.product-card'));
+      var countLabel = document.getElementById('catalog-count-label');
+      var emptyState = document.getElementById('empty-catalog-state');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var cartCountValue = document.getElementById('cart-count-value');
+      var cartNavBtn = document.getElementById('cart-nav-btn');
+      var toast = document.getElementById('cart-toast');
+      var toastText = document.getElementById('cart-toast-text');
+
+      var activeCategory = 'all';
+      var cartCount = 2;
+      var toastTimer = null;
+
+      function applyFiltersAndSort() {
+        var query = (searchInput.value || '').trim().toLowerCase();
+        var onlyInStock = inStockToggle.checked;
+        var sortMode = sortSelect.value;
+
+        var visibleCards = cards.filter(function (card) {
+          var name = (card.getAttribute('data-name') || '').toLowerCase();
+          var cat = card.getAttribute('data-category') || '';
+          var stock = parseInt(card.getAttribute('data-stock') || '0', 10);
+          var text = (card.textContent || '').toLowerCase();
+
+          var matchesQuery = !query || name.indexOf(query) !== -1 || text.indexOf(query) !== -1;
+          var matchesCat = activeCategory === 'all' || cat === activeCategory;
+          var matchesStock = !onlyInStock || stock > 0;
+
+          return matchesQuery && matchesCat && matchesStock;
+        });
+
+        visibleCards.sort(function (a, b) {
+          var pa = parseInt(a.getAttribute('data-price') || '0', 10);
+          var pb = parseInt(b.getAttribute('data-price') || '0', 10);
+          if (sortMode === 'price-asc') return pa - pb;
+          if (sortMode === 'price-desc') return pb - pa;
+          return 0;
+        });
+
+        cards.forEach(function (card) {
+          card.hidden = true;
+        });
+
+        visibleCards.forEach(function (card) {
+          card.hidden = false;
+          productGrid.appendChild(card);
+        });
+
+        countLabel.innerHTML = 'Menampilkan <span class="font-mono text-mono-md text-light-on-surface tabular-nums">' + visibleCards.length + '</span> produk aktif';
+        emptyState.hidden = visibleCards.length > 0;
+        productGrid.hidden = visibleCards.length === 0;
+      }
+
+      categoryButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeCategory = btn.getAttribute('data-category') || 'all';
+          categoryButtons.forEach(function (b) {
+            var isSelected = b === btn;
+            b.className = isSelected
+              ? 'category-filter-btn w-auto lg:w-full text-left flex items-center justify-between px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-tertiary text-light-on-tertiary transition-colors duration-state-change ease-state-change'
+              : 'category-filter-btn w-auto lg:w-full text-left flex items-center justify-between px-gutter-md py-gutter-sm rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+          });
+          applyFiltersAndSort();
+        });
+      });
+
+      searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        applyFiltersAndSort();
+      });
+      searchInput.addEventListener('input', applyFiltersAndSort);
+      inStockToggle.addEventListener('change', applyFiltersAndSort);
+      sortSelect.addEventListener('change', applyFiltersAndSort);
+
+      resetBtn.addEventListener('click', function () {
+        searchInput.value = '';
+        inStockToggle.checked = false;
+        activeCategory = 'all';
+        categoryButtons[0].click();
+      });
+
+      document.querySelectorAll('.add-to-cart-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var productName = btn.getAttribute('data-product-name') || 'Produk';
+          cartCount += 1;
+          cartCountValue.textContent = String(cartCount);
+          cartNavBtn.setAttribute('aria-label', 'Buka keranjang belanja, ' + cartCount + ' item');
+          toastText.textContent = productName + ' ditambahkan ke keranjang.';
+          toast.hidden = false;
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toast.hidden = true;
+          }, 2600);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

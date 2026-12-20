@@ -1,0 +1,6 @@
+{
+  "name": "LunaAudio",
+  "description": "Aplikasi e-commerce perangkat audio presisi dengan integrasi pembayaran Midtrans Snap dan dashboard administrator lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

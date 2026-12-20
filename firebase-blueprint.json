@@ -1,0 +1,406 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "Catalog audio hardware item displayed on the public storefront when active and managed by admins.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Document identifier for the product.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sku": {
+          "type": "string",
+          "description": "Stock keeping unit code.",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name of the audio product.",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "category": {
+          "type": "string",
+          "description": "Primary product category.",
+          "enum": ["Headphone", "DAC", "Speaker"]
+        },
+        "categoryLabel": {
+          "type": "string",
+          "description": "Indonesian display label for the category.",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "shortDescription": {
+          "type": "string",
+          "description": "Concise catalog card summary.",
+          "maxLength": 300
+        },
+        "description": {
+          "type": "string",
+          "description": "Main product detail description.",
+          "minLength": 1,
+          "maxLength": 2000
+        },
+        "longDescription": {
+          "type": "string",
+          "description": "Optional extended description.",
+          "maxLength": 2000
+        },
+        "price": {
+          "type": "number",
+          "description": "Unit price in IDR."
+        },
+        "stock": {
+          "type": "integer",
+          "description": "Available inventory units."
+        },
+        "image_url": {
+          "type": "string",
+          "description": "Product image URL.",
+          "maxLength": 1000
+        },
+        "is_active": {
+          "type": "boolean",
+          "description": "Controls visibility in the public storefront catalog."
+        },
+        "specs": {
+          "type": "array",
+          "description": "Bounded list of up to 10 key-value technical specifications."
+        },
+        "packageContents": {
+          "type": "array",
+          "description": "Bounded list of up to 10 package contents or warranty lines."
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp."
+        }
+      },
+      "required": [
+        "id",
+        "sku",
+        "name",
+        "category",
+        "categoryLabel",
+        "shortDescription",
+        "description",
+        "price",
+        "stock",
+        "image_url",
+        "is_active",
+        "specs",
+        "packageContents",
+        "created_at",
+        "updated_at"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer order summary and payment state without PII contact fields.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Order document ID matching order_number.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "order_number": {
+          "type": "string",
+          "description": "Unique human-readable order number.",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "customer_name": {
+          "type": "string",
+          "description": "Recipient full name shown on receipt.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "total_amount": {
+          "type": "number",
+          "description": "Snapshot total amount in IDR."
+        },
+        "payment_status": {
+          "type": "string",
+          "description": "Midtrans payment status.",
+          "enum": ["Pending", "Paid", "Failed", "Expired", "Cancelled", "Refunded"]
+        },
+        "order_status": {
+          "type": "string",
+          "description": "Internal fulfillment status managed by admins.",
+          "enum": ["New", "Processing", "Shipped", "Completed", "Cancelled"]
+        },
+        "stock_deducted": {
+          "type": "boolean",
+          "description": "Tracks whether product inventory has been deducted for this order."
+        },
+        "items": {
+          "type": "array",
+          "description": "Bounded snapshot list of purchased items (1 to 50 items)."
+        },
+        "payment": {
+          "type": "object",
+          "description": "Midtrans Snap transaction metadata map."
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp."
+        }
+      },
+      "required": [
+        "id",
+        "order_number",
+        "customer_name",
+        "total_amount",
+        "payment_status",
+        "order_status",
+        "stock_deducted",
+        "items",
+        "payment",
+        "created_at",
+        "updated_at"
+      ]
+    },
+    "OrderPrivateContact": {
+      "title": "OrderPrivateContact",
+      "description": "Isolated PII contact and shipping address document readable only by admins.",
+      "type": "object",
+      "properties": {
+        "order_number": {
+          "type": "string",
+          "description": "Parent order number.",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "customer_email": {
+          "type": "string",
+          "format": "email",
+          "description": "Buyer email address.",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "customer_phone": {
+          "type": "string",
+          "description": "Buyer phone or WhatsApp number.",
+          "minLength": 5,
+          "maxLength": 40
+        },
+        "shipping_address": {
+          "type": "string",
+          "description": "Complete shipping destination address.",
+          "minLength": 5,
+          "maxLength": 500
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp."
+        }
+      },
+      "required": [
+        "order_number",
+        "customer_email",
+        "customer_phone",
+        "shipping_address",
+        "created_at",
+        "updated_at"
+      ]
+    },
+    "PaymentNotification": {
+      "title": "PaymentNotification",
+      "description": "Append-only Midtrans payment notification audit log under an order.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Notification document ID.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "order_number": {
+          "type": "string",
+          "description": "Parent order number.",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[A-Z0-9\\-]+$"
+        },
+        "transaction_id": {
+          "type": "string",
+          "description": "Midtrans transaction ID.",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "transaction_status": {
+          "type": "string",
+          "description": "Midtrans transaction status value.",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "payment_type": {
+          "type": "string",
+          "description": "Selected payment channel name.",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "gross_amount": {
+          "type": "string",
+          "description": "Gross transaction amount string.",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "verification_status": {
+          "type": "string",
+          "description": "Verification state of the notification.",
+          "enum": ["verified", "rejected", "duplicate_ignored", "sandbox_simulated"]
+        },
+        "received_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when notification was logged."
+        }
+      },
+      "required": [
+        "id",
+        "order_number",
+        "transaction_id",
+        "transaction_status",
+        "payment_type",
+        "gross_amount",
+        "verification_status",
+        "received_at"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Trusted administrator record keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified administrator email address.",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "name": {
+          "type": "string",
+          "description": "Administrator display name.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "role": {
+          "type": "string",
+          "description": "Administrator role identifier.",
+          "enum": ["Admin"]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        }
+      },
+      "required": ["email", "name", "role", "created_at"]
+    },
+    "StoreMeta": {
+      "title": "StoreMeta",
+      "description": "Storefront baseline KPI metrics and one-time seeding sentinel.",
+      "type": "object",
+      "properties": {
+        "baseOrderCount": {
+          "type": "integer",
+          "description": "Historical order baseline count."
+        },
+        "basePaidCount": {
+          "type": "integer",
+          "description": "Historical paid order baseline count."
+        },
+        "basePendingCount": {
+          "type": "integer",
+          "description": "Historical pending order baseline count."
+        },
+        "baseRevenue": {
+          "type": "number",
+          "description": "Historical paid revenue baseline in IDR."
+        },
+        "orderSequence": {
+          "type": "integer",
+          "description": "Latest sequential order number counter."
+        },
+        "seeded": {
+          "type": "boolean",
+          "description": "Guard sentinel preventing duplicate demo seeding."
+        },
+        "lastWebhookAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp of last processed Midtrans notification."
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp."
+        }
+      },
+      "required": [
+        "baseOrderCount",
+        "basePaidCount",
+        "basePendingCount",
+        "baseRevenue",
+        "orderSequence",
+        "seeded",
+        "lastWebhookAt",
+        "updated_at"
+      ]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Public catalog products readable when active, managed by verified admins."
+    },
+    "/orders/{orderNumber}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Non-PII order summaries and payment status; list restricted to admins."
+    },
+    "/orders/{orderNumber}/private/{docId}": {
+      "schema": { "$ref": "#/entities/OrderPrivateContact" },
+      "description": "Split private subcollection isolating buyer email, phone, and shipping address to admins."
+    },
+    "/orders/{orderNumber}/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/PaymentNotification" },
+      "description": "Append-only Midtrans payment notification audit log scoped under each order."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Trusted administrator UID registry for role-based access control."
+    },
+    "/meta/{metaId}": {
+      "schema": { "$ref": "#/entities/StoreMeta" },
+      "description": "Dashboard baseline metrics and one-time seeding sentinel document."
+    }
+  }
+}

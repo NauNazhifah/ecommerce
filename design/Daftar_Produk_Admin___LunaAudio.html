@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Produk Admin — LunaAudio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0e4733cf266115ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#CAD3FF',
+        'light-secondary': '#BB0112',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E02928',
+        'light-on-secondary-container': '#FFFBFF',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFC9B7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#FFB4AB',
+        'dark-on-secondary': '#690005',
+        'dark-secondary-container': '#BB0112',
+        'dark-on-secondary-container': '#FFC8C1',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFC9B7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Admin Header Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <a href="#admin-dashboard" class="inline-flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary rounded-sm">
+            <span class="w-8 h-8 rounded-DEFAULT bg-light-tertiary text-light-on-tertiary inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">graphic_eq</span>
+            </span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tracking-tight">LunaAudio</span>
+          </a>
+          <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant">
+            Admin
+          </span>
+        </div>
+
+        <nav aria-label="Navigasi admin" class="flex items-center gap-gutter-lg">
+          <a href="#admin-dashboard" class="inline-flex items-center text-label-lg font-label text-light-on-surface-variant hover:text-light-on-surface pb-gutter-xs transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="#admin-products" class="inline-flex items-center text-label-lg font-label text-light-tertiary border-b-2 border-light-tertiary pb-gutter-xs">
+            <span data-design-text-token="label-lg">Produk</span>
+          </a>
+          <a href="#admin-orders" class="inline-flex items-center text-label-lg font-label text-light-on-surface-variant hover:text-light-on-surface pb-gutter-xs transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Pesanan</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#beranda" class="hidden sm:inline-flex items-center gap-gutter-xs text-label-md font-label text-light-on-surface-variant hover:text-light-on-surface px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">storefront</span>
+            <span data-design-text-token="label-md">Lihat Toko</span>
+          </a>
+          <a href="#admin-login" class="inline-flex items-center gap-gutter-xs text-label-md font-label text-light-on-surface-variant hover:text-light-error px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-md">Keluar</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Product Management Content (FR-045 to FR-049) -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Header & Primary Action -->
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Daftar Produk
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Kelola informasi produk, harga, stok, dan status aktif katalog toko.
+          </p>
+        </div>
+
+        <a href="#admin-products-create" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm bg-light-tertiary text-light-on-tertiary hover:bg-light-tertiary-container px-gutter-md py-gutter-sm rounded-DEFAULT transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah Produk Baru</span>
+        </a>
+      </div>
+
+      <!-- Search & Filter Toolbar -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="w-full sm:w-80">
+          <div class="flex items-center w-full bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-xs focus-within:border-light-tertiary focus-within:ring-2 focus-within:ring-light-tertiary">
+            <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant mr-gutter-xs" aria-hidden="true">search</span>
+            <input id="admin-product-search" type="search" aria-label="Cari nama atau SKU produk" placeholder="Cari produk atau SKU..." class="w-full border-0 bg-transparent text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0 p-gutter-xs">
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <label for="status-filter" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Status:</label>
+          <select id="status-filter" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-DEFAULT px-gutter-md py-gutter-xs text-body-md text-light-on-surface focus:border-light-tertiary focus:ring-2 focus:ring-light-tertiary">
+            <option value="all">Semua (6)</option>
+            <option value="active">Aktif (5)</option>
+            <option value="inactive">Nonaktif (1)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Product Table (FR-045 to FR-049) -->
+      <section aria-label="Tabel daftar produk" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <th class="px-gutter-lg py-gutter-sm font-label text-label-md text-light-on-surface-variant">Produk</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Harga</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Stok</th>
+                <th class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Status</th>
+                <th class="px-gutter-lg py-gutter-sm font-label text-label-md text-light-on-surface-variant text-right">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="product-table-body" class="divide-y divide-light-outline-variant">
+              <tr data-name="sinarmonitor m1 studio" data-active="true" class="product-row hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIxEEmMd_wWzpKOZir81zvIIMZebEtZJ9EiMVFZJmU6xX9WWsr4iZYYvPe0-QPHvIbyqvrxzNx1N3cn6EpgXJAvHOJKgB1NJOAQ34yG-hiyzeuavCW2HdXaanPfvTNAPUlxJsaRwu43w249RPb-aAH5LDT7EF6bbQfoImIW9ToK_80TnLb_44geAWbeeahzfTvsjCEVnVekeoNbQ7ALn-nA9nXOGakm2eVKCmg9fmU731SO-VJ9Y9-sSI1" alt="SinarMonitor M1 Studio" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="c60589f76381b4a6===../../images/prod_headphone_m1.jpg">
+                    <div class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">SinarMonitor M1 Studio</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SKU: LNA-HP-M1</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rp 1.850.000</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">14 unit</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <button type="button" class="toggle-active-btn inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Aktif</span>
+                  </button>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <div class="inline-flex items-center gap-gutter-sm">
+                    <a href="#admin-products-edit" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                      <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Edit</span>
+                    </a>
+                  </div>
+                </td>
+              </tr>
+
+              <tr data-name="dac-01 portable amp" data-active="true" class="product-row hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_ZTtMYGxrFyLWFofPg6Rqh-0MKgX8VzAXduUGWBxN0qhD-iHx_vWsKtufS6OF3SO--cV-RTxm65z_lMzq5P7U2oFem-faImD7BjNJb1AQD3yPpWnHugYkvE4xnLw8vmSNkQYhsL0VFshqHW_FwvVXso-KeQpqYikuVC6GZri3xORY5SbkinBVF-jPdBh3dD1kKpcb0AvA2WZsWpsSF_1rGdfKKAa0sgeU_0lSwyPt_umq7c5z" alt="DAC-01 Portable Amp" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="c2369e5dcedd6d98===../../images/prod_dac_amp.jpg">
+                    <div class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">DAC-01 Portable Amp</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SKU: LNA-DAC-01</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rp 945.000</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">2 unit</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <button type="button" class="toggle-active-btn inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Aktif</span>
+                  </button>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <a href="#admin-products-edit" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Edit</span>
+                  </a>
+                </td>
+              </tr>
+
+              <tr data-name="sinardesk s2 bookshelf" data-active="true" class="product-row hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdHb5VQHgSvLAOo_PJlPww1c1v4wtYIt-QYHXm6qZK3CQ_rZMsfgSDCq8ST2BsXa7W0Ej0wpmoP-SwTLxN4mtTC8iW10XVMQ6VYUTVr_fcxLblyotb05w9Mp0tvrfdPcllYd4wWWgpO3g7x1ChdW-7CJu7Dh__m5NzRXomfhLv6GkCo1PtVO3rWmV39MKXCLdS-p_ACW9E0Vwjycdjg8N8Wm6M_id3_cTJdGrlII8xPrtqCjhuOCoOJQ" alt="SinarDesk S2 Bookshelf" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="b266cadf8f046999===../../images/prod_speaker_s2.jpg">
+                    <div class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">SinarDesk S2 Bookshelf</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SKU: LNA-SPK-S2</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rp 2.450.000</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">7 unit</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <button type="button" class="toggle-active-btn inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Aktif</span>
+                  </button>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <a href="#admin-products-edit" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Edit</span>
+                  </a>
+                </td>
+              </tr>
+
+              <tr data-name="kalain-ear e3 monitor" data-active="true" class="product-row hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDW10CzK0KbG4ZwBDQ-1Ga9jku14M-5i71VkAPSmscIKVZ8kW3G37b0s7tpAWz1bQw3a9lNdi5OhnDAp-wIOAmYRKu_uh9_u6qr8az-Ewqqs3OZiCi_4UieUlqEaAHXmmrBxbmweDQQ0W_zHowqufnKqMZKme0NJIPTeImdlLq4Oyt29afrH7E2rY3hjScEMg133tbF4GQk5cAF4vFdsHr0fObDTtRxF-Qa3u0Uv3HqeFdJ6IQ" alt="KalaIn-Ear E3 Monitor" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="aace46c1e24e28a4===../../images/prod_iem_e3.jpg">
+                    <div class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">KalaIn-Ear E3 Monitor</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SKU: LNA-IEM-E3</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rp 620.000</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">21 unit</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <button type="button" class="toggle-active-btn inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Aktif</span>
+                  </button>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <a href="#admin-products-edit" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Edit</span>
+                  </a>
+                </td>
+              </tr>
+
+              <tr data-name="auraclass-a desktop amp" data-active="false" class="product-row hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwsXqJWNqtEIQIJ9-W0J5j-HmHkjxg-jh8gmeoMcbaDJzJRsc0wVY232F6_F2ZPGc4KimymaIFb5TV2Lqs3NG2rMaDxoWSDI6Imsi_SkmjL2PhfbukV5iNsFBPJCWTYezOYf9Aj7UmK8LZEdpqypOBGucABNN74EaRvFK2OVZEQAAqSH-AE-S4jIq0kBb_Oy6gXvPLUibrlmTZYnIhgik914_M4udu11ZJfG4GJTV3q5YDDnWo5mbTFg" alt="AuraClass-A Desktop Amp" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="017babac16b4337f===../../images/prod_desktop_amp.jpg">
+                    <div class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">AuraClass-A Desktop Amp</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SKU: LNA-AMP-A1</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rp 3.290.000</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums">0 unit</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <button type="button" class="toggle-active-btn inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Nonaktif</span>
+                  </button>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <a href="#admin-products-edit" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Edit</span>
+                  </a>
+                </td>
+              </tr>
+
+              <tr data-name="ofc-44 kabel braided" data-active="true" class="product-row hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <td class="px-gutter-lg py-gutter-md">
+                  <div class="flex items-center gap-gutter-md">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYPs18w7GjndDoeHcqQG9ESfw5Pp0MbO7gvAxNIDUPNjbNIcwOAO7SPrOjCEhQRRxhq9KOQpRazEXA8gxPBgUuulO0NU8U1VjSAcUzR55xxzabOBzlDqFAAQMN4huIzIQRjUyt0m-ctBKdSs_7_BFpVTLXslFp46TJKynAVpOVSgC3KH4fFjwM65Ds1Z7LB36JHQjr-l8RskPEYLDHlqkfcfRrP1vWKaFRWcYv_tsASxwhynbRli0" alt="OFC-44 Kabel Braided" class="w-12 h-12 rounded-DEFAULT object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="7bff9dfe6629cd61===../../images/prod_cable_ofc.jpg">
+                    <div class="flex flex-col">
+                      <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">OFC-44 Kabel Braided</span>
+                      <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">SKU: LNA-CBL-44</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">Rp 385.000</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">18 unit</span>
+                </td>
+                <td class="px-gutter-md py-gutter-md">
+                  <button type="button" class="toggle-active-btn inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Aktif</span>
+                  </button>
+                </td>
+                <td class="px-gutter-lg py-gutter-md text-right">
+                  <a href="#admin-products-edit" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-DEFAULT border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md">Edit</span>
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Admin Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">
+          © 2026 LunaAudio Indonesia — Portal Administrator &amp; Monitoring Midtrans.
+        </p>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#admin-dashboard" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Dashboard</a>
+          <a href="#admin-orders" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Pesanan</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('admin-product-search');
+      var statusFilter = document.getElementById('status-filter');
+      var rows = Array.prototype.slice.call(document.querySelectorAll('.product-row'));
+
+      function filterRows() {
+        var q = searchInput.value.trim().toLowerCase();
+        var st = statusFilter.value;
+        rows.forEach(function (row) {
+          var name = row.getAttribute('data-name') || '';
+          var active = row.getAttribute('data-active') === 'true';
+          var matchQ = !q || name.indexOf(q) !== -1;
+          var matchS = st === 'all' || (st === 'active' && active) || (st === 'inactive' && !active);
+          row.hidden = !(matchQ && matchS);
+        });
+      }
+
+      searchInput.addEventListener('input', filterRows);
+      statusFilter.addEventListener('change', filterRows);
+
+      document.querySelectorAll('.toggle-active-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var row = btn.closest('.product-row');
+          var isCurrentlyActive = row.getAttribute('data-active') === 'true';
+          var nextActive = !isCurrentlyActive;
+          row.setAttribute('data-active', nextActive ? 'true' : 'false');
+          btn.className = nextActive
+            ? 'toggle-active-btn inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container'
+            : 'toggle-active-btn inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant';
+          btn.querySelector('span').textContent = nextActive ? 'Aktif' : 'Nonaktif';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
